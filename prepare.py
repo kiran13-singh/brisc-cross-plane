@@ -48,7 +48,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", required=True)
     ap.add_argument("--out", default="index.csv")
-    ap.add_argument("--max-hamming", type=int, default=6)
+    ap.add_argument("--max-hamming", type=int, default=4)
     a = ap.parse_args()
 
     root = Path(a.data).resolve()
